@@ -18,5 +18,3 @@ kill %1 %2 # termina los dos
 jobs -l # bash avisa de que han terminado; después, la lista queda
 vacía
 
-
-#pagina 18 empezar

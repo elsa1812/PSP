@@ -1,5 +1,7 @@
 package Tema2.ejemplos._01CreacionHilos;
 
+//RECOMENDADA
+
 public class CreacionHilos2 {
 	// Forma 2: implementar Runnable y dárselo a un Thread
 	static class Tarea implements Runnable {

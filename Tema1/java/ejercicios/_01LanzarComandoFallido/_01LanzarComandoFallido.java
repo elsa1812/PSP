@@ -1,8 +1,8 @@
-package java.ejercicios._01Ejercicio;
+package java.ejercicios._01LanzarComandoFallido;
 
 import java.io.IOException;
 
-public class _01 {
+public class _01LanzarComandoFallido {
     public static void main(String[] args) throws IOException, InterruptedException {
         ProcessBuilder pb = new ProcessBuilder("ls", "-l", "/no/existe");
         pb.inheritIO();
